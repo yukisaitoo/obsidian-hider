@@ -14,7 +14,7 @@ if you want to view the source, please visit the github repository of this plugi
 
 const prod = (process.argv[2] === "production");
 
-const PLUGIN_ID = "obsidian-hider";
+const PLUGIN_ID = "obsidian-hider-fork";
 
 // Load OBSIDIAN_PATH from .env (path to your vault's plugins folder, relative
 // to $HOME, e.g. /Documents/Log/.obsidian/plugins). The plugin's own folder is
