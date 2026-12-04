@@ -5,9 +5,17 @@
 # npm
 node_modules
 
-# local vault path
+# build output
+dist
+main.js
+*.js.map
+.DS_Store
+
+# local env (vault path for deploy.sh)
 .env
 
-# build
-*.js.map
-main.js
+# obsidian
+data.json
+
+# claude (settings.json is the shared allowlist; .local.json is per-machine)
+.claude/settings.local.json
